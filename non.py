@@ -20,5 +20,10 @@ def create_folder():
 
 if __name__ == "__main__":
     create_folder()
-print(1+1)    
+<<<<<<< HEAD
+print(1+1000)    
 print(33+222)
+=======
+print(1+1000)
+c = c
+>>>>>>> feature1
