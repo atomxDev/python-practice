@@ -20,4 +20,5 @@ def create_folder():
 
 if __name__ == "__main__":
     create_folder()
-print(1+1)    
+print(1+1)
+c = c
